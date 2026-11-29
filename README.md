@@ -32,7 +32,9 @@ I enjoy learning about network security, ethical hacking, Linux, and Python. I c
 **Operating Systems**
 - Linux
 - windows
-- windows server 
+- windows server
+
+- 
 **Security Tools**
 - Nmap
 - Metasploit
