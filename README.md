@@ -43,19 +43,7 @@ I enjoy learning about network security, ethical hacking, Linux, and Python. I c
 - other 
   
 
-## Featured Projects
 
-### Password Strength Checker
-A Python-based tool for evaluating password strength using multiple security criteria.
-
-[View Repository](https://github.com/mohammadAJz/Password-Strength-Checker-Python)
-
-### Custom Wordlist Generator
-A Python-based tool for generating customized wordlists for authorized security testing and educational labs.
-
-[View Repository](https://github.com/mohammadAJz/Custom-Wordlist-Generator)
-
----
 
 *Always learning, building, and improving my cybersecurity skills.*
 <!--
